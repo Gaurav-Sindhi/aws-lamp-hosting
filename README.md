@@ -118,19 +118,19 @@ Project by Gaurav Narayani
 
 ## 🔹 EC2 Instance Configuration
 
-![EC2 Instance](screenshots/Screenshot%202026-05-14%20191421.png)
+![EC2 Instance](Screenshots/Screenshot%202026-05-14%20191421.png)
 
 ---
 
 ## 🔹 EC2 Instance Connect / Ubuntu Server
 
-![Ubuntu Server](screenshots/Screenshot%202026-05-14%20191507.png)
+![Ubuntu Server](Screenshots/Screenshot%202026-05-14%20191507.png)
 
 ---
 
 ## 🔹 LAMP Stack Application Running on AWS EC2
 
-![LAMP App](screenshots/Screenshot%202026-05-14%20191718.png)
+![LAMP App](Screenshots/Screenshot%202026-05-14%20191718.png)
 
 ---
 
